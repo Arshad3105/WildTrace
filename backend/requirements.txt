@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+ultralytics>=8.3,<9
+Pillow>=10,<13
+flask-cors>=4,<7
+# YOLO-World text encoder uses OpenAI CLIP; Git and internet needed at setup.
+clip @ git+https://github.com/ultralytics/CLIP.git
